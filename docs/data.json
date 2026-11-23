@@ -1,7 +1,7 @@
 {
  "app": "Facade PM",
- "version": 3,
- "last_updated": "2026-11-18",
+ "version": 4,
+ "last_updated": "2026-11-23",
  "categories": [
   {
    "id": "daily",
@@ -559,6 +559,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Qty deviation limit clause watch",
+     "detail": "Contract me BOQ qty ±% deviation limit (jaise 10%/25%) ke baad rate revise hota hai. Jo items limit cross kar rahe hain unki list banao aur limit cross hote hi new rate / variation claim raise karo.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "variations-012"
     }
    ]
   },
@@ -685,6 +694,15 @@
       "new"
      ],
      "added_on": "2026-11-18"
+    },
+    {
+     "title": "TDS / GST-TDS credit match karo",
+     "detail": "Har payment aane par client ne kitna TDS / GST-TDS kaata woh note karo aur quarterly 26AS / GST portal credit se match karo. Mismatch ho to turant client accounts ko mail karo, warna woh paisa permanently atak jaata hai.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "client_billing-014"
     }
    ]
   },
@@ -800,6 +818,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Labour cess (BOCW) deduction check",
+     "detail": "Contract me BOCW labour cess (aam taur par 1%) kaun bharega - client deduct karta hai ya hume contractor se recover karna hai - clear karo. Contractor bill me deduction consistent ho aur client bill me bhi sahi dikhe.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "contractor_billing-013"
     }
    ]
   },
@@ -897,6 +924,15 @@
      "priority": "Low",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Retention ke badle BG offer karo",
+     "detail": "Jahan retention bada hai (5-10%), client ko retention release ke badle Bank Guarantee dene ka proposal do. BG commission kam padta hai, cash turant site cycle me aata hai. BG expiry register me entry zaroor karo.",
+     "frequency": "One-time",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "cashflow-011"
     }
    ]
   },
@@ -1021,6 +1057,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Aluminium rate lock at PO",
+     "detail": "Extrusion PO dete waqt aluminium base rate (LME/billet linked) aur kitne din tak rate valid hai likhit me lo. Rate badhne se pehle bulk qty lock karo; client contract me escalation clause hai to base date ka rate record rakho.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "material-014"
     }
    ]
   },
@@ -1118,6 +1163,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Spare glass buffer order",
+     "detail": "Breakage aur size error ke liye har glass type me 1-2% (min 2-3 pcs common sizes) spare order ka decision boss se lo. Replacement glass ka lead time 3-6 hafte hota hai, buffer se handover nahi rukta.",
+     "frequency": "Per stage",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "glass-011"
     }
    ]
   },
@@ -1312,6 +1366,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Civil front availability tracker",
+     "detail": "Floor/elevation wise likho civil contractor ne slab edge, plaster, scaffolding hata ke front kab diya. Front late = hamari delay nahi. Yeh tracker EOT aur idle labour claim ka direct proof banta hai.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "holdups-011"
     }
    ]
   },
@@ -1641,6 +1704,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Wind speed par lifting stop",
+     "detail": "Glass / unit lifting ke liye crane aur vacuum lifter ka max wind limit (manufacturer manual se) site par likh ke lagao. Tez hawa me lifting band - supervisor ka decision log me note ho, delay hindrance register me bhi jaaye.",
+     "frequency": "Daily",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "safety-012"
     }
    ]
   },
@@ -1756,6 +1828,15 @@
      "priority": "Low",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Slab edge survey before bracket",
+     "detail": "Bracket fixing se pehle surveyor se slab edge / beam line ka offset survey karwao. Tolerance se bahar deviation ko drawing par mark karke client ko likhit me do - extra bracket / packing ka variation isi se banta hai.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "qaqc-013"
     }
    ]
   },
@@ -1941,6 +2022,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "MSME supplier ko 45 din me payment",
+     "detail": "Kaunse vendor MSME (Udyam) registered hain uski list banao. Inko 45 din (agreement na ho to 15 din) ke andar pay karna hota hai, warna company ka income-tax deduction (43B(h)) atak sakta hai. Payables plan me MSME bills ko alag colour do.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "vendor-009"
     }
    ]
   },
@@ -2011,6 +2101,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Civil / MEP coordination meeting",
+     "detail": "Har hafte civil aur MEP contractor ke saath 20 min meeting: front, embed plates, scaffold, electrical points, interface clash. Points MOM me owner+date ke saath likho, client ko copy karo.",
+     "frequency": "Weekly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "meetings-008"
     }
    ]
   },
@@ -2196,6 +2295,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Escalation amount formula",
+     "detail": "Escalation = Work done value × Component % × (Current index − Base index) / Base index. Aluminium, glass, labour ka component % aur index source (contract ke hisaab se) Excel me fix rakho, har RA bill ke saath calculate karo.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-23",
+     "id": "formulas-012"
     }
    ]
   },
@@ -2412,6 +2520,14 @@
       "why": "Client penalty ya debit note lagaye to clause aur record ke saath counter karna PM ka sabse kaam ka skill hai.",
       "how": "Ek purane case (jaise Satya 3 EOT) ko clause, dates aur letters ke saath 1 page me likh ke practice karo.",
       "added_on": "2026-11-18"
+     },
+     {
+      "name": "GST & TDS basics (billing ke liye)",
+      "area": "Commercial",
+      "why": "Client bill, contractor bill aur payment me GST, TDS, GST-TDS, labour cess ke deduction samajh na aaye to net receivable galat aata hai aur paisa atakta hai.",
+      "how": "Accounts team ke saath ek RA bill ka poora deduction breakup baith ke samjho; 26AS aur GST credit match karna seekho.",
+      "added_on": "2026-11-23",
+      "id": "skill-must-018"
      }
     ]
    },
@@ -2554,6 +2670,14 @@
       "why": "Naye systems aur rules aate rehte hain.",
       "how": "Hafte me 1 cheez naya seekho - is app ka 'Naya kya hai' dekhte raho.",
       "added_on": "2026-11-01"
+     },
+     {
+      "name": "Excel Power Query / data clean-up",
+      "area": "Technical",
+      "why": "10 sites ka JMR, bill aur material data alag-alag format me aata hai; Power Query se ek click me merge aur refresh hota hai, data entry ka time bachta hai.",
+      "how": "YouTube par Power Query basics (merge, append, unpivot) dekho aur pehle material receipt sheets merge karke try karo.",
+      "added_on": "2026-11-23",
+      "id": "skill-good-018"
      }
     ]
    }
