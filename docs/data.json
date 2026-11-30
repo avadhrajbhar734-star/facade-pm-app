@@ -1,7 +1,7 @@
 {
  "app": "Facade PM",
- "version": 4,
- "last_updated": "2026-11-23",
+ "version": 5,
+ "last_updated": "2026-11-30",
  "categories": [
   {
    "id": "daily",
@@ -126,6 +126,15 @@
       "new"
      ],
      "added_on": "2026-11-18"
+    },
+    {
+     "title": "Material gate pass check",
+     "detail": "Site se bahar jaane wala koi bhi material (return, scrap, dusri site transfer) bina signed gate pass ke na jaaye. Data-entry person roz gate pass ko material issue register se match kare.",
+     "frequency": "Daily",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "daily-014"
     }
    ]
   },
@@ -347,6 +356,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Scrap / offcut sale record",
+     "detail": "Site se nikla aluminium scrap aur offcut ka weight register me likho, sale ki rate aur amount record karo. Scrap weight ko theoretical wastage se milao - bahut zyada ho to material leakage ya galat cutting ka signal hai.",
+     "frequency": "Monthly",
+     "priority": "Low",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "monthly-012"
     }
    ]
   },
@@ -453,6 +471,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "BOQ description vs spec mismatch",
+     "detail": "BOQ item description aur technical spec / drawing ko line by line milao - jaise BOQ me 6mm glass likha aur spec me 8mm, ya powder coat vs anodised. Mismatch mile to execution se pehle RFI karo aur rate impact likho, warna extra cost apne sar aayega.",
+     "frequency": "One-time",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "boq-012"
     }
    ]
   },
@@ -703,6 +730,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "client_billing-014"
+    },
+    {
+     "title": "Bill submission ka received stamp lo",
+     "detail": "Har RA bill ki copy par client office ka received stamp/sign + date lo, ya email submission ka proof rakho. Payment due date isi date se count hoti hai - bina proof ke client bolega 'bill mila hi nahi'.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "client_billing-015"
     }
    ]
   },
@@ -827,6 +863,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "contractor_billing-013"
+    },
+    {
+     "title": "Rework / breakage back-charge note",
+     "detail": "Contractor ki galti se glass toota, ACP kharab hua ya rework hua to usi din photo + quantity + cost ke saath back-charge note banao aur contractor se sign karwao. Bill time par yaad karke kaatne se jhagda hota hai.",
+     "frequency": "Per stage",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "contractor_billing-014"
     }
    ]
   },
@@ -1066,6 +1111,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "material-014"
+    },
+    {
+     "title": "Aluminium cut-length optimisation",
+     "detail": "Profile order se pehle cutting list ko standard length (jaise 6 m) par nest karo taaki offcut kam bache. Expected wastage % pehle fix karo aur actual se compare karo - zyada aaye to cutting team se baat karo.",
+     "frequency": "Per stage",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "material-015"
     }
    ]
   },
@@ -1172,6 +1226,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "glass-011"
+    },
+    {
+     "title": "Glass mark no. unloading par check",
+     "detail": "Unloading ke time har glass ka label/mark number delivery list aur glass schedule se match karo. Galat size ya missing pane usi din supplier ko photo ke saath report karo - baad me claim nahi chalega.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "glass-012"
     }
    ]
   },
@@ -1269,6 +1332,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "RFI register banao",
+     "detail": "Har doubt (level mismatch, missing detail, spec clash) ka RFI number ke saath likhit me bhejo - date, kisko bheja, reply ki need-by date. Reply late aaye to wahi RFI hindrance/EOT ka proof banta hai. CAD person register update kare, tum weekly review karo.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "drawings-011"
     }
    ]
   },
@@ -1501,6 +1573,15 @@
       "new"
      ],
      "added_on": "2026-11-18"
+    },
+    {
+     "title": "Hindrance register par client sign weekly",
+     "detail": "Hindrance register ki weekly copy client/PMC engineer se sign karwao ya email par bhejo. Contemporaneous (usi time ka) record EOT claim me sabse strong proof hota hai - project end par banaya record weak maana jaata hai.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "eot-014"
     }
    ]
   },
@@ -1943,6 +2024,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Defect liability period (DLP) tracker",
+     "detail": "Har site/area ka handover date, DLP start aur end date, aur DLP ke dauraan aaye complaints ek sheet me rakho. DLP khatam hote hi retention release ka letter turant bhejo.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "handover-012"
     }
    ]
   },
@@ -2304,6 +2394,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "formulas-012"
+    },
+    {
+     "title": "Actual cost per sqm",
+     "detail": "Actual cost per sqm = (material + labour + site overhead ka actual kharcha) / installed area (sqm). Isko BOQ rate se compare karo - har system (unitised, semi-unitised, ACP) ka alag nikalo taaki pata chale kaunsa item loss me hai.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-11-30",
+     "id": "formulas-013"
     }
    ]
   },
@@ -2678,6 +2777,22 @@
       "how": "YouTube par Power Query basics (merge, append, unpivot) dekho aur pehle material receipt sheets merge karke try karo.",
       "added_on": "2026-11-23",
       "id": "skill-good-018"
+     },
+     {
+      "name": "Value engineering proposals",
+      "area": "Commercial",
+      "why": "Client ko sasta/fast alternate (profile, glass make, bracket system) dikhane se hold-up khulta hai aur margin bhi bach sakta hai.",
+      "how": "Har proposal me existing vs alternate - cost, time, performance ka simple comparison table banao, aur client approval likhit me lo.",
+      "added_on": "2026-11-30",
+      "id": "skill-good-019"
+     },
+     {
+      "name": "Contract law & arbitration basics",
+      "area": "Commercial",
+      "why": "Payment dispute, penalty ya termination ki situation me notice clause, dispute resolution aur arbitration process ki samajh se company ka case strong rehta hai.",
+      "how": "Apne contracts ke dispute / notice clauses padho, company ke legal ya senior se past cases samjho; legal opinion ke liye hamesha expert se confirm karo.",
+      "added_on": "2026-11-30",
+      "id": "skill-good-020"
      }
     ]
    }
