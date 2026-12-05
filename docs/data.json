@@ -1,7 +1,7 @@
 {
  "app": "Facade PM",
- "version": 5,
- "last_updated": "2026-11-30",
+ "version": 6,
+ "last_updated": "2026-12-05",
  "categories": [
   {
    "id": "daily",
@@ -2473,6 +2473,367 @@
      "tags": [],
      "added_on": "2026-11-18",
      "id": "multisite-007"
+    }
+   ]
+  },
+  {
+   "id": "ops_sop",
+   "name": "Operations Head SOP",
+   "icon": "📘",
+   "items": [
+    {
+     "title": "Role: team ke through delivery, unki jagah nahi",
+     "detail": "Ops Head har awarded project ka owner hai: time par, budget mein, approved quality, fully billed. Kaam hai project set up karna, har gate par check karna, rukawat hatana, resources lagana, aur har hafte management ko sach wali report dena — quantities aur bills khud likhna nahi.",
+     "frequency": "Ongoing",
+     "priority": "High",
+     "tags": [
+      "role",
+      "gates"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-001"
+    },
+    {
+     "title": "Khud banana band: quantities, cutting orders, MB aur bills",
+     "detail": "Quantities aur shop drawings Design banaye. Cutting orders Factory banaye. Measurement, billing, variations aur reconciliation Planning & Billing banaye. Ops Head inka output gates par check karke sign kare.",
+     "frequency": "Ongoing",
+     "priority": "High",
+     "tags": [
+      "role",
+      "departments"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-002"
+    },
+    {
+     "title": "Departments staffed na hon tab bhi format mein kaam",
+     "detail": "Jab tak Design, Factory ya Planning & Billing is kaam ke liye staffed nahi, output ki accountability Ops Head ki rehti hai. Phir bhi har item di hui standard format mein banana hai, taaki baad mein handover ho sake. WhatsApp record nahi hai.",
+     "frequency": "Ongoing",
+     "priority": "High",
+     "tags": [
+      "formats",
+      "handover"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-003"
+    },
+    {
+     "title": "Saat KRA yaad rakho",
+     "detail": "1) Delivery — baseline par complete, delay record aur recover. 2) Profitability — approved budget, actual margin budget ke andar. 3) Billing aur cash — har mahine bill, subcon payment client billing se kabhi zyada nahi. 4) Quality — inspection aur water test, handover par open snag nahi. 5) Safety — zero reportable accidents, har site par HSE plan. 6) Client — approvals, RFIs, complaints time par; handover certificate. 7) Team aur system — staffed, formats, gates, training.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [
+      "kra"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-004"
+    },
+    {
+     "title": "8 phases, 7 gates — records ke bina aage nahi",
+     "detail": "Phases: 1 Contract handover, 2 Mobilisation aur planning, 3 Design aur engineering, 4 Procurement, 5 Fabrication, 6 Site installation, 7 Testing aur handover, 8 Close-out. Jab tak us gate ke records maujood nahi, project aage nahi badhta.",
+     "frequency": "Per project",
+     "priority": "High",
+     "tags": [
+      "phases",
+      "gates"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-005"
+    },
+    {
+     "title": "Saat gates: kya check karke sign",
+     "detail": "G0: handover pack accept (Estimation + Ops Head). G1: budget aur baseline schedule — MD approve, Ops Head recommend. G2: AFC drawings aur quantities freeze — Ops Head + Design Head. G3: critical material received aur inspected. G4: factory QC pass, dispatch clearance. G5: zone installed, water test pass. G6: client handover certificate.",
+     "frequency": "Per gate",
+     "priority": "High",
+     "tags": [
+      "gates"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-006"
+    },
+    {
+     "title": "Monthly commercial loop (Planning & Billing)",
+     "detail": "Installation ke saath chalta rehta hai: joint MB, RA bill, subcontractor certification, variations, material reconciliation, escalation, budget vs actual. Submission se pehle RA bill review karo; PM limit se upar subcon bill countersign; variation request kaam start se pehle approve.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [
+      "billing",
+      "commercial"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-007"
+    },
+    {
+     "title": "Gate 0: handover pack 3 working days mein",
+     "detail": "Work order ke 3 working days ke andar Estimation se handover checklist + pack lo. Har line tick ya N/A; gaps wapas bhejo; PM appoint karo; project code kholo; phir Gate 0 sign. Charter 2 din baad approve.",
+     "frequency": "Once per project",
+     "priority": "High",
+     "tags": [
+      "handover",
+      "gate0"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-008"
+    },
+    {
+     "title": "Gate 1: budget aur baseline 15 din, MD approve",
+     "detail": "Gate 0 ke 15 din mein budget (PM + Planning & Billing) tender costing se check karo, aur baseline schedule mein design–procurement–fabrication–installation linked hon, long-lead identified. Recommend karke Gate Approval Note MD ko bhejo. HR ko manpower, Admin ko site facility requirement do.",
+     "frequency": "Once per project",
+     "priority": "High",
+     "tags": [
+      "planning",
+      "gate1"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-009"
+    },
+    {
+     "title": "Friday registers: drawings, RFI, submittal, schedule, delivery, hindrance",
+     "detail": "Har Friday Design drawing / RFI / submittal registers update kare, Planning & Billing look-ahead, Purchase delivery tracker, site hindrance weekly summary. 7 din se zyada open RFI escalate karo. Related procurement se pehle sample / mock-up approved ho. Saturday review se pehle padh lo.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [
+      "drawings",
+      "rfi"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-010"
+    },
+    {
+     "title": "Gate 2 se pehle BOQ vs AFC qty reconcile",
+     "detail": "Har system par BOQ qty aur AFC drawing qty ka farq ya to accept ho, ya variation register mein entry ban chuki ho. Tabhi Design Head ke saath quantities freeze (Gate 2) sign karo.",
+     "frequency": "Per system",
+     "priority": "High",
+     "tags": [
+      "boq",
+      "gate2",
+      "variations"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-011"
+    },
+    {
+     "title": "Indent take-off se match; GRN usi din; rejected issue na ho",
+     "detail": "Gate 2 ke baad indent AFC take-off + allowed wastage se match kare, phir Purchase ko release. Delivery tracker har Friday: need date se late items par recovery. Inward inspection / GRN har delivery usi din; rejected material issue na ho. Pehle zone ke critical material par Gate 3 sign.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [
+      "procurement",
+      "gate3"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-012"
+    },
+    {
+     "title": "Gate 4: bina factory QC clearance ke lot nahi niklega",
+     "detail": "Production sequence site erection se match kare (plan Monday, dispatch daily). Sites ke beech clash resolve karo. Koi lot tab tak factory se na nikle jab tak QA/QC dispatch clearance sign na ho.",
+     "frequency": "Per lot",
+     "priority": "High",
+     "tags": [
+      "factory",
+      "gate4",
+      "qaqc"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-013"
+    },
+    {
+     "title": "Work-front accept aur method statement, start se pehle",
+     "detail": "Har zone start se pehle work-front acceptance lo; structure defects main contractor ke saath record hon. Pehli installation se pehle method statement aur HSE plan approve karo — access, lifting, anchors, glazing, sealing, testing, hold points cover hon.",
+     "frequency": "Per zone",
+     "priority": "High",
+     "tags": [
+      "installation",
+      "safety"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-014"
+    },
+    {
+     "title": "DPR / DLR roz 7 pm; 7–9 pm padho; 10 am red-item call",
+     "detail": "Site Engineer BOQ units mein DPR aur DLR shaam 7 baje tak bheje (main contractor ka DPR attach ho, substitute nahi). Ops Head 7–9 pm summaries padhe, red items par agle din 10 am tak PMs se call kare — manpower move, urgent purchase. DLR headcount vs plan aur productivity dekho; kami ho to HR se maango.",
+     "frequency": "Daily",
+     "priority": "High",
+     "tags": [
+      "dpr",
+      "rhythm"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-015"
+    },
+    {
+     "title": "Hindrance 48 ghante mein likh kar notify",
+     "detail": "Har hindrance daily register mein aaye, Friday ko weekly summary. Zimmedar party (main contractor / client) ko 48 ghante ke andar writing mein notify karo — letter ref, days lost, idle man-days, cost, EOT/claim link.",
+     "frequency": "Daily",
+     "priority": "High",
+     "tags": [
+      "hindrance",
+      "eot"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-016"
+    },
+    {
+     "title": "Hold point skip ho to kaam roko; water test ke bina zone close nahi",
+     "detail": "Inspection aur test record har activity par. Hold point next activity se pehle sign ho. Failure ya repeat failure review karo. Zone tab close (Gate 5) jab water test pass ho.",
+     "frequency": "Per activity",
+     "priority": "High",
+     "tags": [
+      "qaqc",
+      "gate5"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-017"
+    },
+    {
+     "title": "Extra work bina client ki written approval ke start nahi",
+     "detail": "Variation request kaam start se pehle aani chahiye. Ops Head apni limit ke andar quote approve kare; usse upar MD. PM aur Ops Head ke level par, client ki written approval se pehle extra work allowed nahi — sirf MD ki written approval se. Approval file mein ho, phir start.",
+     "frequency": "On occurrence",
+     "priority": "High",
+     "tags": [
+      "variations"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-018"
+    },
+    {
+     "title": "RA bill 3rd tak: DPR se check, phir approve",
+     "detail": "Planning & Billing joint MB aur RA bill summary mahine ki 3rd tak laye, MB sheets client engineer ke saath jointly signed. Ops Head DPR cumulative qty se milaaye, phir submission ke liye approve kare. Copy Account ko.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [
+      "billing",
+      "ra"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-019"
+    },
+    {
+     "title": "Subcon certified qty client-measured se zyada na ho",
+     "detail": "Har subcontractor bill par certified quantity client-measured cumulative se compare karo. Zyada ho to flag. PM ki limit se upar Ops Head countersign karke Account ko payment ke liye bheje. Subcon payment kabhi client billing se zyada nahi honi chahiye.",
+     "frequency": "Per bill",
+     "priority": "High",
+     "tags": [
+      "contractor",
+      "billing"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-020"
+    },
+    {
+     "title": "Material reco 3rd, cost report 4th — wastage allowance se upar investigate",
+     "detail": "Mahine ki 3rd tak material reconciliation (opening, received, issued, closing, theoretical vs actual, wastage vs allowed). 4th tak budget vs actual cost report, cost to complete aur recovery plan. Jis material ki wastage allowance se upar ho, uski investigation zaroori.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [
+      "material",
+      "cost"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-021"
+    },
+    {
+     "title": "Gate 6: open snag nahi, dossier complete, close-out 30 din",
+     "detail": "Phase 7 mein snag register weekly. Open snags ke saath handover nahi, jab tak client likh kar accept na kare. Dossier mein as-builts, TCs, tests, warranties, O&M, spares, closed snags, keys. Client certificate lo, Gate 6 sign. Close-out report aur management summary Gate 6 ke 30 din ke andar; final account agree; lessons Estimation ko bhi.",
+     "frequency": "Once per project",
+     "priority": "High",
+     "tags": [
+      "handover",
+      "gate6"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-022"
+    },
+    {
+     "title": "Chhah management reports ka calendar",
+     "detail": "Weekly report: Somvar dopahar 12 baje MD ko, Saturday review ke baad. Monthly project MIS: 5th, har project, MD ko. Dashboard: 7th, sab projects ek page, MD aur Partners. Gate Approval Note: Gate 1 aur limit se upar ke decisions, gate se pehle. Exception report: trigger ke 24 ghante (accident immediately). Close-out summary: Gate 6 + 30 din.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [
+      "reports",
+      "rhythm"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-023"
+    },
+    {
+     "title": "Report ke rules: number format se, buri khabar pehli report mein",
+     "detail": "Har number kisi format se aaye, yaad se ya WhatsApp se nahi. WhatsApp sirf alert ho sakta hai; record format hai, project folder mein. Numbers BOQ units aur paise, dates DD-MM-YYYY. Red/Amber/Green har project par same thresholds se. Buri khabar pehli report mein, recovery plan aur date ke saath.",
+     "frequency": "Ongoing",
+     "priority": "High",
+     "tags": [
+      "reports"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-024"
+    },
+    {
+     "title": "Saturday review: fixed 10-point agenda, usi din minutes",
+     "detail": "Chair: Design, Planning & Billing, Purchase, Factory, QA/QC. Agenda: (1) last week actions (2) safety (3) progress vs look-ahead (4) hindrances / client issues (5) drawings, RFIs, overdue approvals (6) late materials (7) production vs site plan (8) next week manpower (9) variations aur billing (10) naye actions, owner aur date. Minutes aur action tracker usi din.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [
+      "meetings",
+      "rhythm"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-025"
+    },
+    {
+     "title": "Escalation kab MD ko jaaye",
+     "detail": "Accident / dangerous incident: immediately, written 24 ghante mein. Milestone 7 din se zyada slip: Ops Head ko 24 ghante, MD ko tab jab 2 hafte mein recovery na ho. Budget head limit se upar forecast: 24 ghante. Extra work bina written order: usi din Ops Head, 7 din mein order na mile to MD. Quality failure ya late material jo milestone affect kare: same day / as soon as it affects a milestone. Client payment 15 din overdue, ya post 15 din khaali: weekly report mein. Dispute: 24 ghante.",
+     "frequency": "On trigger",
+     "priority": "High",
+     "tags": [
+      "escalation"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-026"
+    },
+    {
+     "title": "Approval limits MD bharte hain; usse upar Gate Note / Exception",
+     "detail": "Paise ki limits MD fix karta hai; jab tak blank hain, invent mat karo. Limit se upar ka decision MD ke paas Gate Approval Note ya Exception Report se jaaye. Variation, urgent site purchase, subcon certification aur cost-head overrun isi table se chalte hain. Extra work bina client written approval ke PM/Ops Head level par allowed nahi.",
+     "frequency": "Ongoing",
+     "priority": "High",
+     "tags": [
+      "authority"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-027"
+    },
+    {
+     "title": "KPI monthly dashboard par measure hote hain",
+     "detail": "Poori portfolio, monthly dashboard se: Schedule (baseline ke 7 din ke andar), Margin (budget vs actual), Billing (RA time par, unbilled kam), Variations (sirf written approval se start), Material (wastage allowance ke andar), Quality (first-time water-test, handover par open snag nahi), Safety (zero reportable accidents), Discipline (formats aur reports time par). Targets suggested starting points hote hain, actual data ke baad reset.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [
+      "kpi"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-028"
+    },
+    {
+     "title": "90-din rollout: pehle leakage roko, phir formats, phir gates",
+     "detail": "Din 1–30: har live project par variation register aur budget; sab sites par apna DPR/DLR BOQ units mein; Saturday review minutes ke saath; open BOQ items reconcile. Din 31–60: naye project par Gate 0; drawing/RFI/submittal registers; pehli monthly reconciliation aur MIS; consumables Purchase se; method statements. Din 61–90: PMs name; MB/billing Planning & Billing ko; QA/QC, Stores, HSE set up; ek pilot par saare 7 gates; inspection plans; adoption review.",
+     "frequency": "Once",
+     "priority": "High",
+     "tags": [
+      "rollout"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-029"
+    },
+    {
+     "title": "Site visit: 2 hafte mein ek baar; Red par weekly",
+     "detail": "Har site kam se kam 2 hafte mein ek baar visit. Jo project Red hai, us par weekly. Format due time par na aaye to usi din chase; Saturday review tak bhi missing ho to weekly report mein overdue likho.",
+     "frequency": "Weekly",
+     "priority": "Medium",
+     "tags": [
+      "site-visit",
+      "rhythm"
+     ],
+     "added_on": "2026-12-05",
+     "id": "ops_sop-030"
     }
    ]
   }
