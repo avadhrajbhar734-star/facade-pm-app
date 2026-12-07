@@ -35,3 +35,33 @@ body.printing header,body.printing main,body.printing footer{display:none}body.p
  nav{justify-content:center}
 }
 #print td:nth-child(n+4):not(:last-child){white-space:nowrap}
+
+/* PIN lock */
+html.pin-pending body,html.pin-on body{background:#37474f}
+html.pin-pending body>:not(#pinlock),html.pin-on body>:not(#pinlock){visibility:hidden!important;pointer-events:none!important}
+html.pin-on #pinlock,html.pin-pending #pinlock{visibility:visible!important;pointer-events:auto!important}
+#pinlock{position:fixed;inset:0;z-index:99999;background:#37474f;color:#fff;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:max(20px,env(safe-area-inset-top)) 16px 32px;font-family:inherit;-webkit-user-select:none;user-select:none}
+.pinbox{width:100%;max-width:360px;margin:auto;padding-bottom:12px}
+.pinbrand{opacity:.8;font-size:13px;letter-spacing:.03em}
+#pinlock h1{font-size:22px;margin:6px 0 8px;font-weight:700}
+.pinsub{font-size:14px;line-height:1.4;opacity:.92;margin:0 0 12px}
+.pinmsg{background:#eceff1;color:#222;border-radius:6px;padding:8px 10px;margin:0 0 10px;font-size:14px}
+.pinmsg.err{background:#ffebee;color:#c62828}
+.pindots{display:flex;gap:10px;justify-content:center;margin:6px 0 12px;min-height:16px;padding:6px 0;border-radius:6px}
+.pindots.onfield{background:#455a64}
+.pindots i{width:12px;height:12px;border-radius:50%;border:2px solid #cfd8dc;display:inline-block}
+.pindots i.on{background:#fff;border-color:#fff}
+.pinkeys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 12px}
+.pk{height:52px;font-size:20px;font-weight:600;border:1px solid #90a4ae;border-radius:6px;background:#455a64;color:#fff;touch-action:manipulation;font-family:inherit}
+.pk:disabled{opacity:.4}
+.pk.ok{font-size:15px;background:#eceff1;color:#222}
+.pk.bs{font-size:18px}
+.pinacts{margin-top:10px}
+.pinlink{background:none;border:0;color:#ffe082;text-decoration:underline;padding:8px 0;font-size:14px;font-family:inherit}
+.pinoff{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px}
+.pinoff input{width:18px;height:18px}
+#pinlock .f{color:#cfd8dc}
+#pinlock .i{margin-top:2px}
+#pinlock .small{color:#b0bec5;margin:0 0 8px}
+#pinlock .btn,#pinlock .btn2{margin-top:8px}
+#pinlock .btn2{background:#455a64;color:#fff;border-color:#90a4ae}
