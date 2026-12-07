@@ -1,7 +1,7 @@
 {
  "app": "Facade PM",
- "version": 6,
- "last_updated": "2026-12-05",
+ "version": 7,
+ "last_updated": "2026-12-07",
  "categories": [
   {
    "id": "daily",
@@ -739,6 +739,15 @@
      "tags": [],
      "added_on": "2026-11-30",
      "id": "client_billing-015"
+    },
+    {
+     "title": "Client bill me deduction ka reason likhit mangao",
+     "detail": "Certified bill me client ne koi qty ya amount cut kiya ho to item wise reason written me mangao. Har deduction ko 'agree / dispute / next bill me claim' me classify karke bill tracker me rakho.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "client_billing-016"
     }
    ]
   },
@@ -978,6 +987,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "cashflow-011"
+    },
+    {
+     "title": "Bill-to-cash cycle days track karo",
+     "detail": "Har client bill ke liye submission date, certification date aur payment received date note karo. Site wise average din nikalo — jis site par cycle lamba ho raha hai wahan follow-up aur boss escalation pehle karo.",
+     "frequency": "Monthly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "cashflow-012"
     }
    ]
   },
@@ -1120,6 +1138,15 @@
      "tags": [],
      "added_on": "2026-11-30",
      "id": "material-015"
+    },
+    {
+     "title": "Site-to-site material transfer note",
+     "detail": "Ek site ka surplus profile/hardware dusri site bheje to transfer note banao (qty, item, from-to site, rate basis). Dono site ki material reconciliation me entry ho, warna ek site me shortage aur dusri me excess dikhega.",
+     "frequency": "Per stage",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "material-016"
     }
    ]
   },
@@ -1235,6 +1262,15 @@
      "tags": [],
      "added_on": "2026-11-30",
      "id": "glass-012"
+    },
+    {
+     "title": "Glass delivery se pehle frame readiness check",
+     "detail": "Glass truck bulane se pehle confirm karo ki us elevation ke frames fix, aligned aur QC clear hain, aur crane/manpower available hai. Warna glass site par padi rahegi — breakage risk aur double handling cost.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "glass-013"
     }
    ]
   },
@@ -1341,6 +1377,15 @@
      "tags": [],
      "added_on": "2026-11-30",
      "id": "drawings-011"
+    },
+    {
+     "title": "Superseded drawings site se wapas lo",
+     "detail": "Naya revision issue hote hi purani print site office se collect karke 'SUPERSEDED' stamp ya cancel karo. Drawing register me issue/return dono record rakho, taaki fabrication purani drawing se na ho.",
+     "frequency": "Per stage",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "drawings-012"
     }
    ]
   },
@@ -1679,6 +1724,15 @@
      "priority": "Medium",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Data-entry ka daily close checklist",
+     "detail": "Data-entry person shaam ko 5 cheez confirm kare: aaj ke GRN entry, DPR qty update, contractor attendance, bill tracker status, aur WhatsApp par aaye documents folder me save. Aap Friday ko random 5 entries original challan/JMR se cross-check karo.",
+     "frequency": "Daily",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "team-011"
     }
    ]
   },
@@ -1918,6 +1972,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "qaqc-013"
+    },
+    {
+     "title": "Contractor ka self-inspection pehle",
+     "detail": "Contractor ko bolo ki aapke ya client ke inspection se pehle khud checklist bhar kar de (alignment, sealant, fixings). Bina self-checklist ke inspection request accept mat karo — rework kam hota hai.",
+     "frequency": "Per stage",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "qaqc-014"
     }
    ]
   },
@@ -2033,6 +2096,15 @@
      "tags": [],
      "added_on": "2026-11-30",
      "id": "handover-012"
+    },
+    {
+     "title": "Handover se pehle final measurement lock",
+     "detail": "Area handover se pehle us zone ka final JMR client ke saath sign karwa lo. Handover ke baad measurement par client ka interest kam ho jata hai aur final bill atak jaata hai.",
+     "frequency": "Per stage",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "handover-013"
     }
    ]
   },
@@ -2121,6 +2193,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "vendor-009"
+    },
+    {
+     "title": "Vendor ledger reconciliation quarterly",
+     "detail": "Glass, aluminium, hardware supplier ka statement of account mangao aur accounts ke ledger se match karo: invoice missing, debit note pending, advance adjust nahi hua — sab list banao. Final payment se pehle 'No dues' confirm karo.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "vendor-010"
     }
    ]
   },
@@ -2200,6 +2281,15 @@
      "tags": [],
      "added_on": "2026-11-23",
      "id": "meetings-008"
+    },
+    {
+     "title": "Client meeting se pehle 'ask list' ready",
+     "detail": "Har client meeting me 3 written asks lekar jao: kaunsa decision chahiye, kaunsa bill/JMR sign karwana hai, kaunsa work-front chahiye — need-by date ke saath. MOM me har ask ka answer ya next date likhwao.",
+     "frequency": "Weekly",
+     "priority": "High",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "meetings-009"
     }
    ]
   },
@@ -2279,6 +2369,15 @@
      "priority": "High",
      "tags": [],
      "added_on": "2026-11-01"
+    },
+    {
+     "title": "Har site ka top-3 risk boss report me",
+     "detail": "Weekly report me har site ke liye sirf 3 risk likho (e.g. glass delay, decision pending, civil front nahi) with ₹ impact ya din ka impact jahan figure available ho. Lamba paragraph nahi — ek line per risk.",
+     "frequency": "Weekly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "reports-009"
     }
    ]
   },
@@ -2403,6 +2502,15 @@
      "tags": [],
      "added_on": "2026-11-30",
      "id": "formulas-013"
+    },
+    {
+     "title": "Bill certification % formula",
+     "detail": "Certification % = Client certified amount ÷ Claimed amount × 100. Har site ka har bill ka % nikalo; agar kisi site par % lagatar kam aa raha hai to claim basis, JMR ya documentation me gap hai — wahan pehle fix karo.",
+     "frequency": "Monthly",
+     "priority": "Medium",
+     "tags": [],
+     "added_on": "2026-12-07",
+     "id": "formulas-014"
     }
    ]
   },
@@ -2988,6 +3096,14 @@
       "how": "Accounts team ke saath ek RA bill ka poora deduction breakup baith ke samjho; 26AS aur GST credit match karna seekho.",
       "added_on": "2026-11-23",
       "id": "skill-must-018"
+     },
+     {
+      "name": "Document control discipline",
+      "area": "Management",
+      "why": "Billing, variation aur EOT ka har claim paper par jeet-ta hai; galat revision ya missing JMR se paisa atakta hai.",
+      "how": "Ek fixed folder structure + register (drawings, JMR, letters, MOM) rakho; har document ko date aur ref no. ke saath save karne ki aadat team ko bhi sikhao.",
+      "added_on": "2026-12-07",
+      "id": "skill-must-019"
      }
     ]
    },
@@ -3154,6 +3270,14 @@
       "how": "Apne contracts ke dispute / notice clauses padho, company ke legal ya senior se past cases samjho; legal opinion ke liye hamesha expert se confirm karo.",
       "added_on": "2026-11-30",
       "id": "skill-good-020"
+     },
+     {
+      "name": "Data-driven follow-up (aging & cycle time)",
+      "area": "Commercial",
+      "why": "Boss aur client dono ko numbers se convince karna aasaan hota hai — 'bill 45 din se pending' jaisa.",
+      "how": "Excel me aging, bill-to-cash days aur certification % ka chhota sheet banao; har hafte update karke wahi numbers meeting me use karo.",
+      "added_on": "2026-12-07",
+      "id": "skill-good-021"
      }
     ]
    }
